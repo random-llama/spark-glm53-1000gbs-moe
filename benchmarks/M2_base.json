@@ -1,0 +1,256 @@
+{
+  "label": "M2_base",
+  "timestamp": "2026-12-11T07:25:32-0600",
+  "base_url": "http://127.0.0.1:8898",
+  "model": "GLM-5.3-Flash",
+  "duration_s": 100.8,
+  "health_pre": {
+    "spark1_mem_avail_gib": 11.45,
+    "spark2_mem_avail_gib": 12.99,
+    "spark1_xids_30m": 0,
+    "spark2_xids_30m": 0
+  },
+  "health_post": {
+    "spark1_mem_avail_gib": 10.89,
+    "spark2_mem_avail_gib": 12.82,
+    "spark1_xids_30m": 0,
+    "spark2_xids_30m": 0
+  },
+  "suite_a": {
+    "code200": {
+      "prompt_tokens": 31,
+      "cached_tokens": 0,
+      "completion_tokens": 200,
+      "ttft_s": 0.1794,
+      "total_s": 3.5631,
+      "decode_tps": 58.81,
+      "e2e_tps": 56.13,
+      "prefill_tps": 172.8,
+      "sha8": "96959269",
+      "text_preview": "# Dijkstra's Shortest Path Algorithm\n\nHere's a clean, self-contained implementation using `heapq` with full type annotations and docstrings:\n\n```python\n\"\"\"Dijks",
+      "reasoning_len": 0
+    },
+    "prose200": {
+      "prompt_tokens": 31,
+      "cached_tokens": 0,
+      "completion_tokens": 200,
+      "ttft_s": 0.1776,
+      "total_s": 4.6792,
+      "decode_tps": 44.21,
+      "e2e_tps": 42.74,
+      "prefill_tps": 174.5,
+      "sha8": "436d8967",
+      "text_preview": "# Modern NVMe Solid-State Storage: Wear Leveling, Garbage Collection, and Write Amplification\n\n## The Fundamental Asymmetry\n\nNAND flash memory imposes a constra",
+      "reasoning_len": 0
+    },
+    "prose512": {
+      "prompt_tokens": 30,
+      "cached_tokens": 0,
+      "completion_tokens": 512,
+      "ttft_s": 0.1821,
+      "total_s": 14.2945,
+      "decode_tps": 36.21,
+      "e2e_tps": 35.82,
+      "prefill_tps": 164.76,
+      "sha8": "5de76af1",
+      "text_preview": "# The Night Watch at the Horn\n\nThe *Sea Lark* had been beating her way westward for eleven days, and Captain Elias Marchmont had not slept more than two hours i",
+      "reasoning_len": 0
+    },
+    "raft": {
+      "prompt_tokens": 26,
+      "cached_tokens": 0,
+      "completion_tokens": 200,
+      "ttft_s": 0.1632,
+      "total_s": 4.1652,
+      "decode_tps": 49.73,
+      "e2e_tps": 48.02,
+      "prefill_tps": 159.35,
+      "sha8": "57979679",
+      "text_preview": "# The Raft Consensus Algorithm\n\nRaft is a consensus algorithm designed to be **understandable** \u2014 it solves the same problem as Paxos (getting a cluster of unre",
+      "reasoning_len": 0
+    },
+    "json384": {
+      "prompt_tokens": 57,
+      "cached_tokens": 0,
+      "completion_tokens": 384,
+      "ttft_s": 0.2269,
+      "total_s": 5.3989,
+      "decode_tps": 74.05,
+      "e2e_tps": 71.13,
+      "prefill_tps": 251.22,
+      "sha8": "6d409f2f",
+      "text_preview": "[\n  {\n    \"host_id\": \"srv-001\",\n    \"rack\": \"R12\",\n    \"cpu_cores\": 64,\n    \"ram_gib\": 512,\n    \"nvme_tb\": 7.68,\n    \"roce_gbps\": 200,\n    \"status\": \"online\",\n ",
+      "reasoning_len": 0
+    },
+    "vision_png": {
+      "prompt_tokens": 46,
+      "cached_tokens": 0,
+      "completion_tokens": 16,
+      "ttft_s": 0.7391,
+      "total_s": 0.9221,
+      "decode_tps": 81.99,
+      "e2e_tps": 17.35,
+      "prefill_tps": 62.24,
+      "sha8": "d3294051",
+      "text_preview": "The left side of the image is red and the right side is blue.",
+      "reasoning_len": 0,
+      "pass": true
+    }
+  },
+  "suite_b": {
+    "c1_prose_think": {
+      "prompt_tokens": 38,
+      "cached_tokens": 0,
+      "completion_tokens": 256,
+      "ttft_s": 0.1867,
+      "total_s": 5.7697,
+      "decode_tps": 45.67,
+      "e2e_tps": 44.37,
+      "prefill_tps": 203.52,
+      "sha8": "e3b0c442",
+      "text_preview": "",
+      "reasoning_len": 1185
+    },
+    "c1_code_think": {
+      "prompt_tokens": 32,
+      "cached_tokens": 0,
+      "completion_tokens": 256,
+      "ttft_s": 0.1824,
+      "total_s": 5.9894,
+      "decode_tps": 43.91,
+      "e2e_tps": 42.74,
+      "prefill_tps": 175.47,
+      "sha8": "e3b0c442",
+      "text_preview": "",
+      "reasoning_len": 1149
+    }
+  },
+  "suite_c": {
+    "C4": {
+      "streams": 4,
+      "total_completion_tokens": 800,
+      "wall_s": 12.259,
+      "agg_tps": 65.26,
+      "per_stream_agg_div_n": 16.31,
+      "mean_stream_decode_tps": 17.57
+    },
+    "C8": {
+      "streams": 8,
+      "total_completion_tokens": 1600,
+      "wall_s": 19.743,
+      "agg_tps": 81.04,
+      "per_stream_agg_div_n": 10.13,
+      "mean_stream_decode_tps": 11.01
+    }
+  },
+  "suite_d": {
+    "passed": 12,
+    "total": 12,
+    "items": [
+      {
+        "id": "py_1_merge_intervals",
+        "pass": true,
+        "error": "",
+        "sha8": "584dd7e5"
+      },
+      {
+        "id": "py_2_lru_cache",
+        "pass": true,
+        "error": "",
+        "sha8": "5a63484e"
+      },
+      {
+        "id": "py_3_topo_sort",
+        "pass": true,
+        "error": "",
+        "sha8": "933f1139"
+      },
+      {
+        "id": "py_4_longest_palindrome",
+        "pass": true,
+        "error": "",
+        "sha8": "5c3f806a"
+      },
+      {
+        "id": "math_5_avg_speed",
+        "pass": true,
+        "sha8": "b337bc14",
+        "preview": ":**\n\n2d \u00f7 (d/36) = 2d \u00d7 36/d = 72 km/h\n\n**Check (harmonic mean):** 2 \u00d7 60 \u00d7 90 / (60 + 90) = 10800/150 = 72 \u2713\n\nFINAL: 72"
+      },
+      {
+        "id": "math_6_linear_sys",
+        "pass": true,
+        "sha8": "6e664319",
+        "preview": "4\n\n**Step 4: Verify**\n\n- Equation 1: 3(5) + 2(4) = 15 + 8 = 23 \u2713\n- Equation 2: 5(5) \u2212 4 = 25 \u2212 4 = 21 \u2713\n\nFINAL: x=5, y=4"
+      },
+      {
+        "id": "math_7_probability",
+        "pass": true,
+        "sha8": "d0431393",
+        "preview": "Total balls = 12. P(both red) = (8/12)\u00b7(7/11) = 56/132 = 14/33.\n\nFINAL: 14/33"
+      },
+      {
+        "id": "tool_8_weather",
+        "pass": true,
+        "error": "",
+        "tool_call": {
+          "name": "get_weather",
+          "arguments": {
+            "city": "Austin, TX",
+            "units": "celsius"
+          }
+        }
+      },
+      {
+        "id": "tool_9_nested_query",
+        "pass": true,
+        "error": "",
+        "tool_call": {
+          "name": "query_database",
+          "arguments": {
+            "filters": [
+              {
+                "field": "status",
+                "op": "=",
+                "value": "paid"
+              },
+              {
+                "field": "total",
+                "op": ">",
+                "value": 500
+              }
+            ],
+            "limit": 25,
+            "table": "orders"
+          }
+        }
+      },
+      {
+        "id": "tool_10_nested_deploy",
+        "pass": true,
+        "error": "",
+        "tool_call": {
+          "name": "schedule_deployment",
+          "arguments": {
+            "env": "staging",
+            "rollback": {
+              "enabled": true,
+              "threshold_pct": 2.5
+            },
+            "service": "billing-api"
+          }
+        }
+      },
+      {
+        "id": "sql_11_window",
+        "pass": true,
+        "sha8": "d7ba3f06"
+      },
+      {
+        "id": "vision_12_png",
+        "pass": true,
+        "text": "The left half of this image is **red**, and the right half is **blue**. The image is split vertically down the middle, w"
+      }
+    ]
+  }
+}
