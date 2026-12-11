@@ -8,6 +8,11 @@ This repository extends our DGX Spark Blackwell (`sm_121a`) MoE bandwidth optimi
 
 Combining our single-CTA, zero-spill (`0` stack / `0` spills on `sm_121a`) **Two-Pass Free-Ride Coalesced Top-K** kernel (`kernels/moe_coupled_routing.cuh`, TensorFold Patch `0017`) with TensorFold's native **`HEAD=q4` + `DENSE=q4`** quantization across all 290 attention, KDA, MLA, and shared-expert linears (`-4.86+ GiB/rank`, `0` weight transcoding required!) delivers massive speedups across every single decode regime while actually **improving** `Tool-Eval Hard` (`109` scenarios) from `89/100` to **`90/100`** with only `3` safety warnings and `0` kernel Xids.
 
+## ReceiptBench Certified (`32/32` Checks PASS, `level: valid`, `0` Xids)
+
+- **Run ID:** `8971ba19-8a82-4ede-a684-df137154fe66` (`receiptbench.dev` Spec v0.1, `M1e` Overdrive, linked to `dgx-spark-glm53-1000gbs-recipe`)
+- **Official Headline Metrics:** `c1_draftable = 69.64 tok/s` (`decode med: 77.07`, **2.19x** vs Run 1 `31.83`), `c1_adversarial = 45.56 tok/s` (`decode med: 46.45`, **2.74x** vs `16.64`), `c4_agg = 95.48 tok/s` (`+46.8%`), `c8_agg = 113.84 tok/s` (`+31.5%`), `ttft_p50 = 309.0 ms`, **`Tool-Eval Hard = 91.0 (no_think) / 90.0 (think)`** (up from `89.0 / 89.0`), `0` errors, `0` Xids, `32/32` checks PASS.
+
 ### Locked Scorecard (`2x NVIDIA DGX Spark GB10`, TP=2, 1M Context, Vision ON, `0` Xids)
 
 | Benchmark | Stock `1104` (`L0`) | **`M1e` Overdrive Champion (`4-bit + q4/q4 + CoalMax`)** | `M1d` (`4-bit + q4/q4 + Coal3`) | `M2f` Optional (`EAQ-3.21 + q4/q4 + Coal3`, `4.20M` KV) | Best Gain vs `L0` |
