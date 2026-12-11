@@ -10,8 +10,8 @@ Combining our single-CTA, zero-spill (`0` stack / `0` spills on `sm_121a`) **Two
 
 ## ReceiptBench Certified (`32/32` Checks PASS, `level: valid`, `0` Xids)
 
-- **Run ID:** `8971ba19-8a82-4ede-a684-df137154fe66` (`receiptbench.dev` Spec v0.1, `M1e` Overdrive, linked to `dgx-spark-glm53-1000gbs-recipe`)
-- **Official Headline Metrics:** `c1_draftable = 69.64 tok/s` (`decode med: 77.07`, **2.19x** vs Run 1 `31.83`), `c1_adversarial = 45.56 tok/s` (`decode med: 46.45`, **2.74x** vs `16.64`), `c4_agg = 95.48 tok/s` (`+46.8%`), `c8_agg = 113.84 tok/s` (`+31.5%`), `ttft_p50 = 309.0 ms`, **`Tool-Eval Hard = 91.0 (no_think) / 90.0 (think)`** (up from `89.0 / 89.0`), `0` errors, `0` Xids, `32/32` checks PASS.
+- **Live ReceiptBench Submission:** [PR #10](https://huggingface.co/datasets/receiptbench/results/discussions/10) | [Receipt Page](https://receiptbench.dev/run/9fe85262-59df-46a5-9b2b-5add31f5bcd7) (`run_id: 9fe85262-59df-46a5-9b2b-5add31f5bcd7`, linked to `dgx-spark-glm53-1000gbs-recipe`)
+- **Official Headline Metrics:** `c1_draftable = 69.82 tok/s` (`decode med: 77.84`, **2.19x** vs Run 1 `31.83`), `c1_adversarial = 45.18 tok/s` (`decode med: 46.17`, **2.72x** vs `16.64`), `c4_agg = 98.72 tok/s` (`+51.8%`), `c8_agg = 120.36 tok/s` (`+39.0%`), `ttft_p50 = 310.0 ms`, **`Tool-Eval Hard = 91.0 (no_think) / 91.0 (think)`** (`+2.0` pts UP from `89.0 / 89.0`), `0` errors, `0` Xids, `32/32` checks PASS.
 
 ### Locked Scorecard (`2x NVIDIA DGX Spark GB10`, TP=2, 1M Context, Vision ON, `0` Xids)
 
