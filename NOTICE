@@ -1,0 +1,10 @@
+spark-glm53-1000gbs-moe / dgx-spark-glm53-1000gbs-recipe
+Copyright 2026 Robert Hattala / Random Llama Software, LLC
+
+This software builds upon and attributes the following upstream projects and models:
+- MiaAI-Lab / GLM-5.3-Flash-DGX-Sparks-1104 (TensorFold 81de26f6 + 16 engine patches)
+- TensorFold native CUDA/Zig inference engine (sm_121 Blackwell GB10 kernels)
+- ExLlamaV3 / Turboderp (EXL3 MCG trellis quantization & grouped expert kernels)
+- Zhipu AI / Z.ai GLM-5.3-Flash base architecture (E=288, K=8, 42 MoE layers + MTP)
+- Mia-AiLab/GLM-5.3-Flash-EXL3-4bpw-TensorFold (non-abliterated stock EXL3 4-bit checkpoint, fetched directly by user from Hugging Face)
+- incoai/GLM-5.3-Flash-DFlash2 (optional DFlash2 drafter weights, CC BY-NC-ND 4.0 non-commercial; NOT redistributed here; use DRAFTER=mtp for MIT/Apache-2.0 commercial-clean serving)

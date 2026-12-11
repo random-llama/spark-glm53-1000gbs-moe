@@ -1,0 +1,420 @@
+{
+  "label": "R4_eaq_prefill_audit",
+  "elapsed_s": 2.39,
+  "checkpoint": "Mia-AiLab/GLM-5.3-Flash-EXL3-4bpw-TensorFold@76c0b5173166",
+  "num_moe_layers": 42,
+  "num_experts": 288,
+  "top_k": 8,
+  "checkpoint_exl3_codebook": "mcg",
+  "checkpoint_expert_bits_observed": [
+    4
+  ],
+  "router_energy_summary": {
+    "mean_top48_energy_share": 0.4958,
+    "mean_top64_energy_share": 0.6025,
+    "mean_top96_energy_share": 0.7646,
+    "mean_gini": 0.5696,
+    "min_top64_layer": {
+      "layer": 3,
+      "top32_energy": 0.2033,
+      "top48_energy": 0.2881,
+      "top64_energy": 0.367,
+      "top96_energy": 0.5089,
+      "gini": 0.2838,
+      "zero_hit_experts": 15
+    },
+    "max_top64_layer": {
+      "layer": 23,
+      "top32_energy": 0.5295,
+      "top48_energy": 0.6907,
+      "top64_energy": 0.8037,
+      "top96_energy": 0.9268,
+      "gini": 0.7319,
+      "zero_hit_experts": 109
+    }
+  },
+  "mcg_mixed_bitwidth_decision": {
+    "status": "SKIPPED_AND_DOCUMENTED_IN_NEGATIVE_RESULTS",
+    "reason": "1) TensorFold 1104 Patch 0001 natively supports per-expert whole-bit mcg widths (k2 in {2,4,6,8,10,12,14,16}), so mixed 3b/4b mcg experts require quantizing from the original BF16/FP8 master checkpoint (~190+ GB) rather than re-quantizing already-4bpw EXL3 trellises (which compounds quantization error without Hessian calibration). 2) Observed router energy concentration across L3..44 shows Top-64/288 experts (22.2% of experts) capture 60.2% of sum(w^2) energy (Gini=0.570). 3) Prefill (M>=128) already runs TensorFold 1104's fused EXL3 prompt-kernel + ABSORB_MMA=1 + Q8 dense linears at 1,350-1,381 tok/s, and Free-Ride Coal bypasses prefill (!prompt) so cold prefill throughput is 100% preserved."
+  },
+  "per_layer_stats": [
+    {
+      "layer": 3,
+      "top32_energy": 0.2033,
+      "top48_energy": 0.2881,
+      "top64_energy": 0.367,
+      "top96_energy": 0.5089,
+      "gini": 0.2838,
+      "zero_hit_experts": 15
+    },
+    {
+      "layer": 4,
+      "top32_energy": 0.2792,
+      "top48_energy": 0.3915,
+      "top64_energy": 0.4909,
+      "top96_energy": 0.6633,
+      "gini": 0.4728,
+      "zero_hit_experts": 39
+    },
+    {
+      "layer": 5,
+      "top32_energy": 0.2875,
+      "top48_energy": 0.3911,
+      "top64_energy": 0.4805,
+      "top96_energy": 0.6333,
+      "gini": 0.4396,
+      "zero_hit_experts": 31
+    },
+    {
+      "layer": 6,
+      "top32_energy": 0.3269,
+      "top48_energy": 0.4537,
+      "top64_energy": 0.5611,
+      "top96_energy": 0.7303,
+      "gini": 0.5422,
+      "zero_hit_experts": 64
+    },
+    {
+      "layer": 7,
+      "top32_energy": 0.3601,
+      "top48_energy": 0.4821,
+      "top64_energy": 0.589,
+      "top96_energy": 0.7604,
+      "gini": 0.5728,
+      "zero_hit_experts": 63
+    },
+    {
+      "layer": 8,
+      "top32_energy": 0.4232,
+      "top48_energy": 0.5675,
+      "top64_energy": 0.6851,
+      "top96_energy": 0.859,
+      "gini": 0.6527,
+      "zero_hit_experts": 79
+    },
+    {
+      "layer": 9,
+      "top32_energy": 0.3962,
+      "top48_energy": 0.5324,
+      "top64_energy": 0.6468,
+      "top96_energy": 0.8168,
+      "gini": 0.6195,
+      "zero_hit_experts": 72
+    },
+    {
+      "layer": 10,
+      "top32_energy": 0.4216,
+      "top48_energy": 0.5695,
+      "top64_energy": 0.6878,
+      "top96_energy": 0.8521,
+      "gini": 0.6509,
+      "zero_hit_experts": 81
+    },
+    {
+      "layer": 11,
+      "top32_energy": 0.4212,
+      "top48_energy": 0.5561,
+      "top64_energy": 0.6724,
+      "top96_energy": 0.8425,
+      "gini": 0.6464,
+      "zero_hit_experts": 84
+    },
+    {
+      "layer": 12,
+      "top32_energy": 0.4524,
+      "top48_energy": 0.6041,
+      "top64_energy": 0.7233,
+      "top96_energy": 0.8688,
+      "gini": 0.6691,
+      "zero_hit_experts": 72
+    },
+    {
+      "layer": 13,
+      "top32_energy": 0.3771,
+      "top48_energy": 0.5071,
+      "top64_energy": 0.6156,
+      "top96_energy": 0.7811,
+      "gini": 0.584,
+      "zero_hit_experts": 54
+    },
+    {
+      "layer": 14,
+      "top32_energy": 0.3716,
+      "top48_energy": 0.4932,
+      "top64_energy": 0.5947,
+      "top96_energy": 0.7537,
+      "gini": 0.5704,
+      "zero_hit_experts": 58
+    },
+    {
+      "layer": 15,
+      "top32_energy": 0.3799,
+      "top48_energy": 0.5162,
+      "top64_energy": 0.6332,
+      "top96_energy": 0.8066,
+      "gini": 0.6097,
+      "zero_hit_experts": 76
+    },
+    {
+      "layer": 16,
+      "top32_energy": 0.403,
+      "top48_energy": 0.5463,
+      "top64_energy": 0.6635,
+      "top96_energy": 0.819,
+      "gini": 0.6215,
+      "zero_hit_experts": 69
+    },
+    {
+      "layer": 17,
+      "top32_energy": 0.4124,
+      "top48_energy": 0.5464,
+      "top64_energy": 0.6564,
+      "top96_energy": 0.8156,
+      "gini": 0.6257,
+      "zero_hit_experts": 78
+    },
+    {
+      "layer": 18,
+      "top32_energy": 0.3563,
+      "top48_energy": 0.4867,
+      "top64_energy": 0.5996,
+      "top96_energy": 0.7705,
+      "gini": 0.5802,
+      "zero_hit_experts": 61
+    },
+    {
+      "layer": 19,
+      "top32_energy": 0.424,
+      "top48_energy": 0.5642,
+      "top64_energy": 0.6828,
+      "top96_energy": 0.8546,
+      "gini": 0.6551,
+      "zero_hit_experts": 94
+    },
+    {
+      "layer": 20,
+      "top32_energy": 0.4732,
+      "top48_energy": 0.6191,
+      "top64_energy": 0.7255,
+      "top96_energy": 0.8735,
+      "gini": 0.6792,
+      "zero_hit_experts": 83
+    },
+    {
+      "layer": 21,
+      "top32_energy": 0.4782,
+      "top48_energy": 0.6217,
+      "top64_energy": 0.734,
+      "top96_energy": 0.8793,
+      "gini": 0.6867,
+      "zero_hit_experts": 88
+    },
+    {
+      "layer": 22,
+      "top32_energy": 0.4956,
+      "top48_energy": 0.6464,
+      "top64_energy": 0.7622,
+      "top96_energy": 0.9012,
+      "gini": 0.7065,
+      "zero_hit_experts": 90
+    },
+    {
+      "layer": 23,
+      "top32_energy": 0.5295,
+      "top48_energy": 0.6907,
+      "top64_energy": 0.8037,
+      "top96_energy": 0.9268,
+      "gini": 0.7319,
+      "zero_hit_experts": 109
+    },
+    {
+      "layer": 24,
+      "top32_energy": 0.405,
+      "top48_energy": 0.5491,
+      "top64_energy": 0.6616,
+      "top96_energy": 0.8289,
+      "gini": 0.6342,
+      "zero_hit_experts": 83
+    },
+    {
+      "layer": 25,
+      "top32_energy": 0.3562,
+      "top48_energy": 0.4823,
+      "top64_energy": 0.5914,
+      "top96_energy": 0.7715,
+      "gini": 0.578,
+      "zero_hit_experts": 63
+    },
+    {
+      "layer": 26,
+      "top32_energy": 0.3428,
+      "top48_energy": 0.465,
+      "top64_energy": 0.5748,
+      "top96_energy": 0.754,
+      "gini": 0.5622,
+      "zero_hit_experts": 52
+    },
+    {
+      "layer": 27,
+      "top32_energy": 0.3646,
+      "top48_energy": 0.4979,
+      "top64_energy": 0.6128,
+      "top96_energy": 0.7884,
+      "gini": 0.594,
+      "zero_hit_experts": 72
+    },
+    {
+      "layer": 28,
+      "top32_energy": 0.3525,
+      "top48_energy": 0.4829,
+      "top64_energy": 0.5892,
+      "top96_energy": 0.7578,
+      "gini": 0.5658,
+      "zero_hit_experts": 62
+    },
+    {
+      "layer": 29,
+      "top32_energy": 0.3603,
+      "top48_energy": 0.4923,
+      "top64_energy": 0.605,
+      "top96_energy": 0.7731,
+      "gini": 0.5787,
+      "zero_hit_experts": 53
+    },
+    {
+      "layer": 30,
+      "top32_energy": 0.3072,
+      "top48_energy": 0.4255,
+      "top64_energy": 0.5307,
+      "top96_energy": 0.7047,
+      "gini": 0.5176,
+      "zero_hit_experts": 53
+    },
+    {
+      "layer": 31,
+      "top32_energy": 0.3451,
+      "top48_energy": 0.4606,
+      "top64_energy": 0.5622,
+      "top96_energy": 0.7291,
+      "gini": 0.5348,
+      "zero_hit_experts": 46
+    },
+    {
+      "layer": 32,
+      "top32_energy": 0.3127,
+      "top48_energy": 0.4391,
+      "top64_energy": 0.5507,
+      "top96_energy": 0.7233,
+      "gini": 0.5263,
+      "zero_hit_experts": 43
+    },
+    {
+      "layer": 33,
+      "top32_energy": 0.3112,
+      "top48_energy": 0.4256,
+      "top64_energy": 0.5245,
+      "top96_energy": 0.6887,
+      "gini": 0.489,
+      "zero_hit_experts": 26
+    },
+    {
+      "layer": 34,
+      "top32_energy": 0.3333,
+      "top48_energy": 0.4438,
+      "top64_energy": 0.538,
+      "top96_energy": 0.6908,
+      "gini": 0.4951,
+      "zero_hit_experts": 30
+    },
+    {
+      "layer": 35,
+      "top32_energy": 0.3233,
+      "top48_energy": 0.4376,
+      "top64_energy": 0.5355,
+      "top96_energy": 0.696,
+      "gini": 0.5056,
+      "zero_hit_experts": 37
+    },
+    {
+      "layer": 36,
+      "top32_energy": 0.3043,
+      "top48_energy": 0.4162,
+      "top64_energy": 0.5121,
+      "top96_energy": 0.6719,
+      "gini": 0.4804,
+      "zero_hit_experts": 33
+    },
+    {
+      "layer": 37,
+      "top32_energy": 0.2981,
+      "top48_energy": 0.4063,
+      "top64_energy": 0.5039,
+      "top96_energy": 0.6684,
+      "gini": 0.4764,
+      "zero_hit_experts": 34
+    },
+    {
+      "layer": 38,
+      "top32_energy": 0.328,
+      "top48_energy": 0.4469,
+      "top64_energy": 0.5491,
+      "top96_energy": 0.7156,
+      "gini": 0.518,
+      "zero_hit_experts": 35
+    },
+    {
+      "layer": 39,
+      "top32_energy": 0.3318,
+      "top48_energy": 0.45,
+      "top64_energy": 0.55,
+      "top96_energy": 0.7035,
+      "gini": 0.5055,
+      "zero_hit_experts": 38
+    },
+    {
+      "layer": 40,
+      "top32_energy": 0.3235,
+      "top48_energy": 0.4347,
+      "top64_energy": 0.5334,
+      "top96_energy": 0.6953,
+      "gini": 0.5062,
+      "zero_hit_experts": 45
+    },
+    {
+      "layer": 41,
+      "top32_energy": 0.3402,
+      "top48_energy": 0.4493,
+      "top64_energy": 0.5416,
+      "top96_energy": 0.7003,
+      "gini": 0.5076,
+      "zero_hit_experts": 37
+    },
+    {
+      "layer": 42,
+      "top32_energy": 0.3544,
+      "top48_energy": 0.4748,
+      "top64_energy": 0.5805,
+      "top96_energy": 0.7485,
+      "gini": 0.5494,
+      "zero_hit_experts": 44
+    },
+    {
+      "layer": 43,
+      "top32_energy": 0.3886,
+      "top48_energy": 0.5236,
+      "top64_energy": 0.6308,
+      "top96_energy": 0.7846,
+      "gini": 0.5893,
+      "zero_hit_experts": 44
+    },
+    {
+      "layer": 44,
+      "top32_energy": 0.4162,
+      "top48_energy": 0.5449,
+      "top64_energy": 0.6519,
+      "top96_energy": 0.8027,
+      "gini": 0.6087,
+      "zero_hit_experts": 50
+    }
+  ]
+}

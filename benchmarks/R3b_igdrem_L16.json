@@ -1,0 +1,256 @@
+{
+  "label": "R3b_igdrem_L16",
+  "timestamp": "2026-12-11T04:07:27-0600",
+  "base_url": "http://127.0.0.1:8898/v1",
+  "model": "GLM-5.3-Flash",
+  "duration_s": 115.2,
+  "health_pre": {
+    "spark1_mem_avail_gib": 7.61,
+    "spark2_mem_avail_gib": 9.22,
+    "spark1_xids_30m": 0,
+    "spark2_xids_30m": 0
+  },
+  "health_post": {
+    "spark1_mem_avail_gib": 7.03,
+    "spark2_mem_avail_gib": 8.94,
+    "spark1_xids_30m": 0,
+    "spark2_xids_30m": 0
+  },
+  "suite_a": {
+    "code200": {
+      "prompt_tokens": 31,
+      "cached_tokens": 0,
+      "completion_tokens": 200,
+      "ttft_s": 0.177,
+      "total_s": 3.4036,
+      "decode_tps": 61.68,
+      "e2e_tps": 58.76,
+      "prefill_tps": 175.13,
+      "sha8": "f1e10265",
+      "text_preview": "# Dijkstra's Shortest Path Algorithm\n\nHere's a clean, self-contained implementation using `heapq` with full type annotations and docstrings:\n\n```python\nimport h",
+      "reasoning_len": 0
+    },
+    "prose200": {
+      "prompt_tokens": 31,
+      "cached_tokens": 0,
+      "completion_tokens": 200,
+      "ttft_s": 0.182,
+      "total_s": 4.5105,
+      "decode_tps": 45.97,
+      "e2e_tps": 44.34,
+      "prefill_tps": 170.37,
+      "sha8": "94f42f25",
+      "text_preview": "# Modern NVMe Solid-State Storage: Wear Leveling, Garbage Collection, and Write Amplification\n\n## Overview\n\nNAND flash memory presents a fundamental asymmetry t",
+      "reasoning_len": 0
+    },
+    "prose512": {
+      "prompt_tokens": 30,
+      "cached_tokens": 0,
+      "completion_tokens": 512,
+      "ttft_s": 0.172,
+      "total_s": 15.0495,
+      "decode_tps": 34.35,
+      "e2e_tps": 34.02,
+      "prefill_tps": 174.43,
+      "sha8": "b9f222d9",
+      "text_preview": "# The Horn at Midnight\n\nThe *Sea Lark* had been beating against the westerlies for eleven days when the fog came down like a wet wool blanket thrown over the wo",
+      "reasoning_len": 0
+    },
+    "raft": {
+      "prompt_tokens": 26,
+      "cached_tokens": 0,
+      "completion_tokens": 200,
+      "ttft_s": 0.1698,
+      "total_s": 4.4193,
+      "decode_tps": 46.83,
+      "e2e_tps": 45.26,
+      "prefill_tps": 153.1,
+      "sha8": "36b1d946",
+      "text_preview": "# Raft Consensus Algorithm\n\nRaft is a consensus algorithm designed to be **understandable** while solving the same problem as Paxos: getting a cluster of machin",
+      "reasoning_len": 0
+    },
+    "json384": {
+      "prompt_tokens": 57,
+      "cached_tokens": 0,
+      "completion_tokens": 384,
+      "ttft_s": 0.2322,
+      "total_s": 4.9813,
+      "decode_tps": 80.65,
+      "e2e_tps": 77.09,
+      "prefill_tps": 245.46,
+      "sha8": "9ace3636",
+      "text_preview": "```json\n[\n  {\n    \"host_id\": \"001\",\n    \"rack\": \"R01\",\n    \"cpu_cores\": 64,\n    \"ram_gib\": 512,\n    \"nvme_tb\": 15.36,\n    \"roce_gbps\": 400,\n    \"status\": \"deplo",
+      "reasoning_len": 0
+    },
+    "vision_png": {
+      "prompt_tokens": 46,
+      "cached_tokens": 0,
+      "completion_tokens": 29,
+      "ttft_s": 0.7357,
+      "total_s": 1.0932,
+      "decode_tps": 78.32,
+      "e2e_tps": 26.53,
+      "prefill_tps": 62.52,
+      "sha8": "4437c321",
+      "text_preview": "The left side of the image is red and the right side is blue.</think>The left side is red and the right side is blue.",
+      "reasoning_len": 0,
+      "pass": true
+    }
+  },
+  "suite_b": {
+    "c1_prose_think": {
+      "prompt_tokens": 38,
+      "cached_tokens": 0,
+      "completion_tokens": 256,
+      "ttft_s": 0.1898,
+      "total_s": 5.9547,
+      "decode_tps": 44.23,
+      "e2e_tps": 42.99,
+      "prefill_tps": 200.16,
+      "sha8": "e3b0c442",
+      "text_preview": "",
+      "reasoning_len": 1196
+    },
+    "c1_code_think": {
+      "prompt_tokens": 32,
+      "cached_tokens": 0,
+      "completion_tokens": 256,
+      "ttft_s": 0.1843,
+      "total_s": 5.8029,
+      "decode_tps": 45.39,
+      "e2e_tps": 44.12,
+      "prefill_tps": 173.67,
+      "sha8": "e3b0c442",
+      "text_preview": "",
+      "reasoning_len": 1220
+    }
+  },
+  "suite_c": {
+    "C4": {
+      "streams": 4,
+      "total_completion_tokens": 800,
+      "wall_s": 10.17,
+      "agg_tps": 78.66,
+      "per_stream_agg_div_n": 19.67,
+      "mean_stream_decode_tps": 21.12
+    },
+    "C8": {
+      "streams": 8,
+      "total_completion_tokens": 1600,
+      "wall_s": 16.352,
+      "agg_tps": 97.85,
+      "per_stream_agg_div_n": 12.23,
+      "mean_stream_decode_tps": 13.31
+    }
+  },
+  "suite_d": {
+    "passed": 7,
+    "total": 12,
+    "items": [
+      {
+        "id": "py_1_merge_intervals",
+        "pass": false,
+        "error": "SyntaxError: closing parenthesis ')' does not match opening parenthesis '[' (<py_1_merge_intervals>, line 1)",
+        "sha8": "9d14b117"
+      },
+      {
+        "id": "py_2_lru_cache",
+        "pass": false,
+        "error": "TypeError: LRUCache() takes no arguments",
+        "sha8": "d87bfaf4"
+      },
+      {
+        "id": "py_3_topo_sort",
+        "pass": false,
+        "error": "SyntaxError: closing parenthesis ')' does not match opening parenthesis '[' (<py_3_topo_sort>, line 1)",
+        "sha8": "30ed7195"
+      },
+      {
+        "id": "py_4_longest_palindrome",
+        "pass": false,
+        "error": "SyntaxError: invalid syntax (<py_4_longest_palindrome>, line 5)",
+        "sha8": "ca1e9ff6"
+      },
+      {
+        "id": "math_5_avg_speed",
+        "pass": false,
+        "sha8": "6c3bbab3",
+        "preview": "\\text{ hours}$$\n\nHmm, that's wrong \u2014 I should add the fractions directly:\n$$\\frac{d}{60} + \\frac{d}{90} = d\\left(\\frac{1"
+      },
+      {
+        "id": "math_6_linear_sys",
+        "pass": true,
+        "sha8": "3115ed35",
+        "preview": "y = 4$$\n\n## Verification\n\n**Equation 1:** 3x + 2y = 3(5) + 2(4) = 15 + 8 = 23 \u2713\n**Equation 2:** 5x \u2212 y = 5(5) \u2212 4 = 25 \u2212"
+      },
+      {
+        "id": "math_7_probability",
+        "pass": true,
+        "sha8": "35f9dfdd",
+        "preview": "Simplify**\n\ngcd(56, 132) = 4\n\n56/132 = 14/33\n\n**Check via combinations:** C(8,2)/C(12,2) = 28/12 = 14/33 \u2713\n\nFINAL: 14/33"
+      },
+      {
+        "id": "tool_8_weather",
+        "pass": true,
+        "error": "",
+        "tool_call": {
+          "name": "get_weather",
+          "arguments": {
+            "city": "Austin",
+            "units": "celsius"
+          }
+        }
+      },
+      {
+        "id": "tool_9_nested_query",
+        "pass": true,
+        "error": "",
+        "tool_call": {
+          "name": "query_database",
+          "arguments": {
+            "filters": [
+              {
+                "field": "status",
+                "value": "paid",
+                "op": "eq"
+              },
+              {
+                "field": "total",
+                "value": 500,
+                "op": "gt"
+              }
+            ],
+            "limit": 25,
+            "table": "orders"
+          }
+        }
+      },
+      {
+        "id": "tool_10_nested_deploy",
+        "pass": true,
+        "error": "",
+        "tool_call": {
+          "name": "schedule_deployment",
+          "arguments": {
+            "env": "staging",
+            "service": "billing-api",
+            "rollback": {
+              "enabled": true,
+              "threshold_pct": 2.5
+            }
+          }
+        }
+      },
+      {
+        "id": "sql_11_window",
+        "pass": true,
+        "sha8": "37245895"
+      },
+      {
+        "id": "vision_12_png",
+        "pass": true,
+        "text": "The left half of this image is red, and the right half is blue. This is a simple two-color image divided vertically down"
+      }
+    ]
+  }
+}
